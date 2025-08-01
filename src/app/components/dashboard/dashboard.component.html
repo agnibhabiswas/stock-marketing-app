@@ -1,0 +1,159 @@
+<div class="container-fluid mt-4">
+  <!-- Header Section -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="dashboard-header text-center">
+        <h1 class="display-4 text-primary mb-2">
+          <i class="fas fa-chart-line me-3"></i>
+          Stock Market Dashboard
+        </h1>
+        <p class="lead text-muted">Explore top performing companies in the market</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search and Actions Section -->
+  <div class="row mb-4">
+    <div class="col-md-8">
+      <div class="input-group input-group-lg">
+        <span class="input-group-text">
+          <i class="fas fa-search"></i>
+        </span>
+        <input type="text" class="form-control" 
+               (keyup)="applyFilter($event)" 
+               placeholder="Search by name, CEO, or stock price...">
+      </div>
+    </div>
+    <div class="col-md-4 d-flex align-items-center justify-content-end">
+      <button type="button" class="btn btn-primary btn-lg" 
+              (click)="addCompany()">
+        <i class="fas fa-plus me-2"></i>
+        Add New Company
+      </button>
+    </div>
+  </div>
+
+  <!-- Loading State -->
+  <div *ngIf="isLoading" class="loading-container text-center py-5">
+    <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <p class="mt-3 text-muted">Loading companies...</p>
+  </div>
+
+  <!-- Company Cards Grid -->
+  <div *ngIf="!isLoading" class="row">
+    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12 mb-4" 
+         *ngFor="let company of filteredCompanies; trackBy: trackByCompanyId">
+      <div class="card company-card h-100 shadow-sm border-0">
+        <!-- Company Logo Header -->
+        <div class="card-header bg-light text-center p-3 border-0">
+          <div class="logo-container">
+            <!-- Simple company initials display -->
+            <div class="company-logo-simple rounded d-flex align-items-center justify-content-center">
+              <span class="initials-text">{{getCompanyInitials(company.companyName)}}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Company Information -->
+        <div class="card-body p-3">
+          <div class="company-info">
+            <h5 class="card-title company-name mb-3 text-center">{{company.companyName}}</h5>
+            <div class="company-details">
+              <div class="detail-item d-flex justify-content-between mb-2">
+                <span class="detail-label fw-bold">Stock Price:</span>
+                <span class="badge bg-success fs-6">${{company.companyStockPrice.toFixed(2)}}</span>
+              </div>
+              <div class="detail-item d-flex justify-content-between mb-2">
+                <span class="detail-label fw-bold">CEO:</span>
+                <span class="ceo-name">{{company.companyCEO}}</span>
+              </div>
+              <div class="detail-item d-flex justify-content-between">
+                <span class="detail-label fw-bold">Company ID:</span>
+                <span class="badge bg-secondary">#{{company.companyId}}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="card-footer bg-white border-0 p-3">
+          <div class="action-buttons d-flex justify-content-between">
+            <button type="button" class="btn btn-outline-primary btn-sm" 
+                    (click)="viewCompany(company); $event.stopPropagation()"
+                    title="View Details">
+              <i class="fas fa-eye me-1"></i>
+              View
+            </button>
+            <button type="button" class="btn btn-outline-warning btn-sm" 
+                    (click)="editCompany(company); $event.stopPropagation()"
+                    title="Edit Company">
+              <i class="fas fa-edit me-1"></i>
+              Edit
+            </button>
+            <button type="button" class="btn btn-outline-danger btn-sm" 
+                    (click)="deleteCompany(company); $event.stopPropagation()"
+                    title="Delete Company"
+                    [disabled]="isLoading">
+              <i class="fas fa-trash me-1"></i>
+              Delete
+            </button>
+          </div>
+          
+          <!-- Debug info (remove this later) -->
+          <div class="text-muted small mt-2" style="font-size: 10px;">
+            Debug: ID={{company.companyId}}, Name={{company.companyName}}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- No Results State -->
+  <div *ngIf="!isLoading && filteredCompanies.length === 0" 
+       class="no-results text-center py-5">
+    <i class="fas fa-search-minus fa-4x text-muted mb-3"></i>
+    <h4 class="text-muted">No companies found</h4>
+    <p class="text-muted">Try adjusting your search criteria</p>
+  </div>
+
+  <!-- Summary Stats -->
+  <div *ngIf="!isLoading && filteredCompanies.length > 0" 
+       class="row mt-5">
+    <div class="col-12">
+      <div class="card summary-card border-0 shadow-sm">
+        <div class="card-body p-4">
+          <h5 class="card-title text-center mb-4">
+            <i class="fas fa-chart-bar me-2"></i>
+            Market Summary
+          </h5>
+          <div class="row text-center">
+            <div class="col-md-4">
+              <div class="stat-item">
+                <h3 class="stat-number text-primary mb-1">{{filteredCompanies.length}}</h3>
+                <p class="stat-label text-muted mb-0">Total Companies</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="stat-item">
+                <h3 class="stat-number text-success mb-1">
+                  ${{getAverageStockPrice().toFixed(2)}}
+                </h3>
+                <p class="stat-label text-muted mb-0">Average Stock Price</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="stat-item">
+                <h3 class="stat-number text-info mb-1">
+                  ${{getHighestStockPrice().toFixed(2)}}
+                </h3>
+                <p class="stat-label text-muted mb-0">Highest Stock Price</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

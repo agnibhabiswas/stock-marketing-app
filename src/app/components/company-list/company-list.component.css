@@ -1,0 +1,386 @@
+.mat-table {
+  width: 100%;
+  background: white;
+}
+
+.mat-header-cell {
+  background-color: #f8f9fa;
+  font-weight: bold;
+  color: #495057;
+}
+
+.mat-row:hover {
+  background-color: #f8f9fa;
+  transition: background-color 0.3s ease;
+}
+
+.mat-cell {
+  padding: 12px 8px;
+}
+
+.btn-group .mat-icon-button {
+  margin: 0 2px;
+}
+
+.card {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+  border-radius: 8px;
+}
+
+.card-header {
+  border-radius: 8px 8px 0 0 !important;
+}
+
+.table-responsive {
+  border-radius: 0 0 8px 8px;
+}
+
+.badge {
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.mat-form-field {
+  margin-bottom: 1rem;
+}
+
+.mat-paginator {
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+}
+
+/* Fix pagination layout - move page size selector to the right */
+.mat-paginator {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mat-paginator-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mat-paginator-page-size {
+  order: 2;
+  margin-left: auto;
+}
+
+.mat-paginator-range-actions {
+  order: 1;
+  margin-right: auto;
+}
+
+/* Alternative approach - force flexbox layout */
+.mat-paginator-container {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+}
+
+.mat-paginator-page-size {
+  order: 2 !important;
+}
+
+.mat-paginator-range-actions {
+  order: 1 !important;
+}
+
+/* Material Design Pagination */
+.material-paginator {
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+  padding: 0;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+.paginator-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 16px;
+  min-height: 56px;
+}
+
+/* Page Size Selector (Left) */
+.page-size-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 200px;
+  position: relative;
+}
+
+.page-size-text {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.87);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.page-size-select {
+  min-width: 60px;
+}
+
+.page-size-select .mat-select-trigger {
+  height: 32px;
+}
+
+/* Page Information (Center) */
+.page-info-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.page-range {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.87);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* Navigation Controls (Right) */
+.navigation-container {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  min-width: 200px;
+  justify-content: flex-end;
+}
+
+.nav-button {
+  min-width: 80px;
+  height: 36px;
+  border-radius: 4px;
+  margin: 0 4px;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: none;
+}
+
+.nav-button:hover:not([disabled]) {
+  background-color: rgba(0, 0, 0, 0.04);
+  transform: translateY(-1px);
+}
+
+.nav-button[disabled] {
+  color: rgba(0, 0, 0, 0.38);
+  background-color: transparent;
+}
+
+.nav-button:not([disabled]) {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: transparent;
+}
+
+.nav-button:not([disabled]):hover {
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Dropdown Styling */
+.custom-select-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.custom-select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 60px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.87);
+  transition: border-color 0.2s ease;
+}
+
+.custom-select-trigger:hover {
+  border-color: #999;
+}
+
+.custom-select-trigger.open {
+  border-color: #1976d2;
+}
+
+.dropdown-arrow {
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.54);
+  transition: transform 0.2s ease;
+}
+
+.custom-select-trigger.open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.custom-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease;
+}
+
+.custom-dropdown.show {
+  max-height: 200px;
+}
+
+.dropdown-option {
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.87);
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-option:hover {
+  background-color: #f5f5f5;
+}
+
+.dropdown-option.selected {
+  background-color: #e3f2fd;
+  color: #1976d2;
+  font-weight: 500;
+}
+
+/* Fix dropdown overlay positioning */
+.page-size-container {
+  position: relative;
+  z-index: 1;
+}
+
+.page-size-select {
+  position: relative;
+  z-index: 2;
+}
+
+/* Ensure the overlay appears correctly positioned */
+.cdk-overlay-pane {
+  position: absolute !important;
+  z-index: 1000 !important;
+  transform: none !important;
+}
+
+.mat-select-panel {
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  right: auto !important;
+  z-index: 1001 !important;
+  margin-top: 0 !important;
+  transform: none !important;
+}
+
+/* Force the dropdown to appear directly below the select */
+.page-size-select .mat-select-trigger {
+  position: relative;
+}
+
+.page-size-select .mat-select-value {
+  position: relative;
+}
+
+/* Override any Material Design positioning */
+.cdk-overlay-container {
+  position: relative !important;
+}
+
+.cdk-overlay-pane.mat-select-panel {
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  transform: none !important;
+}
+
+/* Additional positioning fixes */
+.mat-select-panel-above {
+  top: auto !important;
+  bottom: 100% !important;
+}
+
+/* Ensure the dropdown appears in the correct position relative to the select */
+.page-size-select {
+  position: relative;
+  display: inline-block;
+}
+
+.page-size-select .mat-select-trigger {
+  position: relative;
+  display: inline-block;
+}
+
+/* Force the overlay to position correctly */
+.cdk-overlay-pane[style*="transform"] {
+  transform: none !important;
+}
+
+/* Fix tooltip container positioning */
+.cdk-describedby-message-container {
+  position: fixed !important;
+  top: -1000px !important;
+  left: -1000px !important;
+  z-index: -1 !important;
+}
+
+/* Ensure proper stacking context */
+.material-paginator {
+  position: relative;
+  z-index: 1;
+}
+
+.paginator-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .paginator-content {
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 16px;
+  }
+  
+  .page-size-container {
+    min-width: auto;
+    justify-content: center;
+  }
+  
+  .navigation-container {
+    min-width: auto;
+    justify-content: center;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .btn-group .mat-icon-button {
+    margin: 0;
+  }
+} 

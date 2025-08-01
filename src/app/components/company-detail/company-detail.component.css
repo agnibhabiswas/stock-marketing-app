@@ -1,0 +1,291 @@
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  border-radius: 12px 12px 0 0 !important;
+  border-bottom: none;
+}
+
+.card-footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  border-radius: 0 0 12px 12px;
+}
+
+.form-label {
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.form-control-plaintext {
+  padding: 0.5rem 0;
+  border: none;
+  background: transparent;
+}
+
+.badge {
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+}
+
+.btn-group .mat-raised-button {
+  margin-left: 0.5rem;
+}
+
+.border-end {
+  border-right: 1px solid #dee2e6 !important;
+}
+
+@media (max-width: 768px) {
+  .border-end {
+    border-right: none !important;
+    border-bottom: 1px solid #dee2e6 !important;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .btn-group {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .btn-group .mat-raised-button {
+    margin-left: 0;
+  }
+}
+
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Text Visibility Fixes */
+.text-muted {
+  color: #000000 !important;
+}
+
+.text-primary {
+  color: #000000 !important;
+}
+
+.text-success {
+  color: #000000 !important;
+}
+
+.form-control-plaintext {
+  color: #000000 !important;
+}
+
+.card-title {
+  color: #000000 !important;
+}
+
+.card-header h3 {
+  color: #ffffff !important;
+}
+
+.bg-light .card-title {
+  color: #000000 !important;
+}
+
+.bg-light h6 {
+  color: #000000 !important;
+}
+
+.bg-light h4 {
+  color: #000000 !important;
+}
+
+/* Material Button Fixes */
+.mat-stroked-button {
+  color: #000000 !important;
+  border-color: #000000 !important;
+  background-color: transparent !important;
+}
+
+.mat-stroked-button:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+  color: #000000 !important;
+}
+
+.mat-raised-button {
+  color: #ffffff !important;
+  background-color: #007bff !important;
+}
+
+.mat-raised-button:hover {
+  background-color: #0056b3 !important;
+  color: #ffffff !important;
+}
+
+/* Specific MDC Button Text Color Override to Gray */
+.mdc-button .mdc-button__label {
+  color: #212529 !important;
+  font-weight: 600 !important;
+}
+
+.mat-mdc-outlined-button .mdc-button__label {
+  color: #212529 !important;
+  font-weight: 600 !important;
+}
+
+.mat-mdc-raised-button .mdc-button__label {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+/* Card Footer Button Text */
+.card-footer .mdc-button__label {
+  color: #212529 !important;
+  font-weight: 600 !important;
+}
+
+/* Ensure icons are also visible */
+.mdc-button__label i {
+  color: inherit !important;
+}
+
+/* Button background fixes for better contrast */
+.mat-mdc-outlined-button {
+  background-color: #ffffff !important;
+  border: 2px solid #212529 !important;
+}
+
+.mat-mdc-raised-button {
+  background-color: #007bff !important;
+}
+
+/* Specific fix for Back to List button */
+button[mat-stroked-button] .mdc-button__label {
+  color: #000000 !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Alternative selector for Back to List */
+.mat-mdc-outlined-button .mdc-button__label {
+  color: #000000 !important;
+  font-weight: 700 !important;
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+}
+
+/* Ultra-specific targeting for the Back to List button */
+.card-footer .mdc-button--outlined .mdc-button__label {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  font-weight: 900 !important;
+  font-size: 14px !important;
+  display: inline-block !important;
+}
+
+/* Force visibility for any button label in card footer */
+.card-footer .mdc-button__label {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  font-weight: 900 !important;
+  font-size: 14px !important;
+  display: inline-block !important;
+  text-shadow: none !important;
+}
+
+/* Force icon visibility too */
+.card-footer .mdc-button__label i {
+  color: #000000 !important;
+}
+
+/* Override any Material Design defaults */
+.mat-mdc-button-base .mdc-button__label {
+  color: #000000 !important;
+  background-color: #000000 !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  font-weight: 900 !important;
+}
+
+/* Footer Button Container */
+.card-footer {
+  background-color: #f8f9fa !important;
+}
+
+.card-footer .d-flex {
+  align-items: center;
+}
+
+/* Loading and Error Text */
+.alert-danger {
+  color: #721c24 !important;
+}
+
+div[class*="text-center"] p {
+  color: #000000 !important;
+}
+
+/* Red color for Back to List button */
+button[mat-stroked-button] .mdc-button__label {
+  color: #dc3545 !important;
+  font-weight: 900 !important;
+  font-size: 16px !important;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Multiple selectors to ensure red color */
+.mat-mdc-outlined-button .mdc-button__label {
+  color: #dc3545 !important;
+  font-weight: 900 !important;
+  background-color: transparent !important;
+}
+
+.card-footer .mdc-button--outlined .mdc-button__label {
+  color: #dc3545 !important;
+  background-color: transparent !important;
+  font-weight: 900 !important;
+  font-size: 16px !important;
+}
+
+/* Target the specific button containing "Back to List" */
+.card-footer button:first-child .mdc-button__label {
+  color: #dc3545 !important;
+  font-weight: 900 !important;
+  font-size: 16px !important;
+  background-color: transparent !important;
+}
+
+/* Force red color on the icon too */
+.card-footer button:first-child .mdc-button__label i {
+  color: #dc3545 !important;
+}
+
+/* Target actual rendered Material Design classes */
+.mdc-button--outlined .mdc-button__label {
+  color: #dc3545 !important;
+  font-weight: 900 !important;
+  font-size: 16px !important;
+}
+
+.mat-mdc-outlined-button .mdc-button__label {
+  color: #dc3545 !important;
+  font-weight: 900 !important;
+  font-size: 16px !important;
+}
+
+/* Target the specific Material button classes from your HTML */
+.mat-unthemed .mdc-button__label {
+  color: #dc3545 !important;
+  font-weight: 900 !important;
+  font-size: 16px !important;
+}
+
+.mat-mdc-button-base .mdc-button__label {
+  color: #dc3545 !important;
+  font-weight: 900 !important;
+  font-size: 16px !important;
+} 

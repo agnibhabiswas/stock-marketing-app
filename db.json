@@ -1,0 +1,84 @@
+{
+  "companies": [
+    {
+      "id": "1",
+      "companyId": 1,
+      "companyName": "Apple Inc.",
+      "companyStockPrice": 150.25,
+      "companyCEO": "Tim Cook",
+      "companyLogo": "https://logo.clearbit.com/apple.com"
+    },
+    {
+      "id": "2",
+      "companyId": 2,
+      "companyName": "Microsoft Corporation",
+      "companyStockPrice": 320.5,
+      "companyCEO": "Satya Nadella",
+      "companyLogo": "https://logo.clearbit.com/microsoft.com"
+    },
+    {
+      "id": "3",
+      "companyId": 3,
+      "companyName": "Google LLC",
+      "companyStockPrice": 2800.75,
+      "companyCEO": "Sundar Pichai",
+      "companyLogo": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "id": "4",
+      "companyId": 4,
+      "companyName": "Amazon.com Inc.",
+      "companyStockPrice": 3300,
+      "companyCEO": "Andy Jassy",
+      "companyLogo": "https://logo.clearbit.com/amazon.com"
+    },
+    {
+      "id": "5",
+      "companyId": 5,
+      "companyName": "Tesla Inc.",
+      "companyStockPrice": 850.3,
+      "companyCEO": "Elon Musk",
+      "companyLogo": "https://logo.clearbit.com/tesla.com"
+    },
+    {
+      "id": "6",
+      "companyId": 6,
+      "companyName": "Netflix Inc.",
+      "companyStockPrice": 450.2,
+      "companyCEO": "Ted Sarandos",
+      "companyLogo": "https://logo.clearbit.com/netflix.com"
+    },
+    {
+      "id": "7",
+      "companyId": 7,
+      "companyName": "Meta Platforms Inc.",
+      "companyStockPrice": 280.9,
+      "companyCEO": "Mark Zuckerberg",
+      "companyLogo": "https://logo.clearbit.com/meta.com"
+    },
+    {
+      "id": "8",
+      "companyId": 8,
+      "companyName": "NVIDIA Corporation",
+      "companyStockPrice": 420.6,
+      "companyCEO": "Jensen Huang",
+      "companyLogo": "https://logo.clearbit.com/nvidia.com"
+    },
+    {
+      "id": "9",
+      "companyId": 9,
+      "companyName": "Johnson & Johnson",
+      "companyStockPrice": 165.4,
+      "companyCEO": "Joaquin Duato",
+      "companyLogo": "https://logo.clearbit.com/jnj.com"
+    },
+    {
+      "id": "10",
+      "companyId": 10,
+      "companyName": "Procter & Gamble",
+      "companyStockPrice": 145.8,
+      "companyCEO": "Jon Moeller",
+      "companyLogo": "https://logo.clearbit.com/pg.com"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  border-radius: 12px 12px 0 0 !important;
+  border-bottom: none;
+}
+
+.mat-form-field {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.mat-form-field label {
+  font-size: 1rem;
+  color: #555;
+}
+
+.is-invalid {
+  border-color: #dc3545;
+}
+
+.mat-error {
+  color: #dc3545;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.badge {
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.spinner-border {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Form validation styles */
+.mat-form-field.mat-form-field-invalid .mat-form-field-outline {
+  color: #dc3545;
+}
+
+.mat-form-field.mat-form-field-invalid .mat-form-field-label {
+  color: #dc3545;
+}
+
+/* Preview card styles */
+.card.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+.card.bg-light .card-header {
+  background-color: #e9ecef !important;
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* New styles for /add-company page */
+.form-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.save {
+  background-color: #007bff;
+  color: white;
+}
+
+button.cancel {
+  background-color: #dc3545;
+  color: white;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.preview {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.preview p {
+  margin-bottom: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.preview .badge {
+  transition: all 0.2s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .d-flex.justify-content-between {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

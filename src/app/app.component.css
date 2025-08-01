@@ -1,0 +1,61 @@
+/* Navbar Styles for Better Visibility */
+.navbar-dark .navbar-brand {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.navbar-dark .navbar-brand:hover {
+  color: #f8f9fa !important;
+}
+
+.navbar-dark .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.navbar-dark .nav-link:hover {
+  color: #f8f9fa !important;
+}
+
+.navbar-dark .nav-link.active {
+  color: #ffc107 !important;
+  font-weight: 600;
+}
+
+.navbar-dark .navbar-text {
+  color: #ffffff !important;
+}
+
+/* Footer Styles */
+.bg-dark {
+  background-color: #212529 !important;
+}
+
+.bg-dark .text-white {
+  color: #ffffff !important;
+}
+
+footer.bg-dark p {
+  color: #ffffff !important;
+}
+
+/* Main Content Adjustments */
+.main-content {
+  min-height: calc(100vh - 120px);
+}
+
+/* Glass Effect Enhancement */
+.glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.title.center {
+  color: #000000 !important;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
